@@ -1,0 +1,16 @@
+﻿README,
+https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE171011,
+dataset,GSE171011
+Next Generation Sequencing of Papillary Thyroid Cancer tissue sample and adjacent normal tissue,
+,
+"Public on Mar 29, 2021",
+Title,Next Generation Sequencing of Papillary Thyroid Cancer tissue sample and adjacent normal tissue
+Organism,Homo sapiens
+Experiment type,Expression profiling by high throughput sequencing
+,Non-coding RNA profiling by high throughput sequencing
+Summary,"Purpose: Next-generation sequencing (NGS) has revolutionized systems-based analysis of Papillary Thyroid Cancer tissue sample and adjacent normal tissue. The goals of this study are to analysis the different circRNAs expression between Cancer tissue sample and adjacent normal tissue. Quantitative reverse transcription polymerase chain reaction (qRT–PCR) methods and to evaluate protocols for optimal high-throughput data analysis. We performed circRNA-seq in Papillary Thyroid Cancer tissue sample and adjacent normal tissue. We found that through the deep sequencing of four pairs PTC and adjacent nontumor tissues, we identified 16569 circRNAs, 720 circRNAs were differentials expressed, among them, 301 upregulated and 419 downregulated."
+,
+Overall design,Papillary Thyroid Cancer tissue sample and adjacent normal tissue
+,
+Contributor(s),"Lv C, Sun W, Ji X, Zhang H"
+Citation(s),"Lv C, Sun W, Huang J, Qin Y et al. Expression Profiles of Circular RNAs in Human Papillary Thyroid Carcinoma Based on RNA Deep Sequencing. Onco Targets Ther 2021;14:3821-3832. PMID: 34188490"
